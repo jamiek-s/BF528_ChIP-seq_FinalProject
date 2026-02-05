@@ -1,0 +1,9 @@
+sample,ftp
+cDC1_WT1,ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR288/090/SRR28895190/SRR28895190.fastq.gz
+cDC2_WT1,ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR288/089/SRR28895189/SRR28895189.fastq.gz
+cDC1_KO1,ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR288/088/SRR28895188/SRR28895188.fastq.gz
+cDC2_KO1,ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR288/087/SRR28895187/SRR28895187.fastq.gz
+cDC1_WT2,ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR288/086/SRR28895186/SRR28895186.fastq.gz
+cDC2_WT2,ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR288/085/SRR28895185/SRR28895185.fastq.gz
+cDC1_KO2,ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR288/084/SRR28895184/SRR28895184.fastq.gz
+cDC2_KO2,ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR288/083/SRR28895183/SRR28895183.fastq.gz
